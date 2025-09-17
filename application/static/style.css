@@ -1,0 +1,50 @@
+@font-face{
+    font-family: shareTech;
+    src: url('ShareTechMono.ttf');
+}
+@font-face {
+    font-family: Dense;
+    src: url('Dense.otf');
+}
+@font-face {
+    font-family: AurulentSans;
+    src: url('AurulentSans.otf');
+}
+@font-face {
+    font-family: AmericanCaptain;
+    src: url('AmericanCaptain.otf');
+}
+@font-face {
+    font-family: Arvo-Bold;
+    src: url('Arvo-Bold.ttf');
+}
+@font-face {
+    font-family: Arvo-Regular;
+    src: url('Arvo-Regular.ttf');
+}
+@font-face {
+    font-family: Bison-Bold;
+    src: url('Bison-Bold.ttf');
+}
+@font-face {
+    font-family: Quartzo;
+    src: url('Quartzo.otf');
+}
+@font-face {
+    font-family: Exo2-Regular;
+    src: url('Exo2-Regular.ttf');
+}
+@font-face {
+    font-family: Exo2-Thin;
+    src: url('Exo2-Thin.ttf');
+}
+@font-face {
+    font-family: Exo2-Bold;
+    src: url('Exo2-Bold.ttf');
+}
+.fontColor{
+    color: rgb(200, 50, 40);
+}
+.itemColor:hover{
+    color: rgb(200, 50, 40);
+}

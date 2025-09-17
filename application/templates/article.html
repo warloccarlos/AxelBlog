@@ -1,0 +1,23 @@
+{% extends 'template.html' %}
+
+{% block title %}
+    Article - Axel
+{% endblock %}
+
+{% block content %}
+
+    <div class="container-fluid d-flex justify-content-center align-items-center mt-4 mb-4 rounded-4" style="background-color: rgba(37, 36, 34, 0.9);">
+        <div class="col-lg-8 p-1">
+            <div class="text-center fs-1 rounded-2 p-2" style="color: rgb(235, 94, 40); font-family: AmericanCaptain; ">
+                {{ data.title }}
+            </div>
+            <div class="container-fluid bg-light ">
+                <div class="row mt-2 mb-2 p-3" style="font-family: AurulentSans; background-color: rgba(37, 36, 34, 0.9);">
+                    <div class="col-6 text-light">Author: &nbsp;&nbsp;{{ data.author }}</div>
+                    <div class="col-6 text-light text-end">{{ data.postDate.date() }}</div>
+                </div>
+                <div class="container mb-3 p-3">{{ data.body |safe}}</div>
+            </div>
+        </div>
+    </div>
+{% endblock %}

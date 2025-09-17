@@ -1,0 +1,32 @@
+{% extends 'template.html' %}
+
+{% block title %}
+    Login - Axel
+{% endblock %}
+
+{% block content %}
+
+    <div class="container-fluid d-flex justify-content-center align-items-center mt-4 mb-4 rounded-4" style="background-color: rgba(37, 36, 34, 0.9);">
+        <div class="col-lg-6 p-4">
+            <div class="text-center fs-4 rounded-2 p-1 text-danger" style="font-family: AmericanCaptain; ">
+                For Admin use only!
+            </div>
+            <div class="text-center fs-1 rounded-2 p-2" style="color: rgb(235, 94, 40); font-family: AmericanCaptain; ">
+                L o g i n
+            </div>
+            <form method="POST" action="">
+                <div class="mb-3">
+                    <label for="exampleInputEmail1" class="form-label text-light" style="font-family: Exo2-Regular;">Email address</label>
+                    <input type="email" class="form-control" name="email" id="exampleInputEmail1" autocomplete="false" aria-describedby="emailHelp">
+                    <div id="emailHelp" class="form-text text-danger">We'll never share your email with anyone else.</div>
+                </div>
+                <div class="mb-3">
+                    <label for="exampleInputPassword1" class="form-label text-light" style="font-family: Exo2-Regular;">Password</label>
+                    <input type="password" class="form-control" name="passw" id="exampleInputPassword1">
+                </div>
+                <button type="submit" class="btn btn-light">Login</button>
+            </form>
+        </div>
+    </div>
+
+{% endblock %}

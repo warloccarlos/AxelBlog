@@ -1,0 +1,45 @@
+{% extends 'template.html' %}
+
+{% block title %}
+    Articles - Axel
+{% endblock %}
+
+{% block content %}
+
+    <div class="container-fluid d-flex justify-content-center align-items-center mt-4 mb-4 rounded-4" style="background-color: rgba(37, 36, 34, 0.9);">
+        <div class="col-lg-8 p-2">
+            <div class="text-center fs-1 rounded-2 p-2" style="color: rgb(235, 94, 40); font-family: AmericanCaptain; ">
+                A r t i c l e s
+            </div>
+            <div class="row bg-dark p-2 m-1 rounded-3" style="color: rgb(235, 94, 40);">
+                <div class="col-2 text-center">
+                    Author
+                </div>
+                <div class="col-8 text-center">
+                    Title
+                </div>
+                <div class="col-2 text-center">
+                    Date
+                </div>
+            </div>
+            {% for d in data %}
+                <div class="row bg-light p-2 m-1 rounded-3" style="color: rgb(235, 94, 40);">
+                    <div class="col-2 text-center">
+                        <a href="article/{{ d.id }}" class="text-decoration-none" style="color: rgb(235, 94, 40)">
+                            {{ d.author }}
+                        </a>
+                    </div>
+                    <div class="col-8 text-center" id="title">
+                        <a href="article/{{ d.id }}" class="text-decoration-none" style="color: rgb(235, 94, 40)">
+                            {{ d.title }}
+                        </a>
+                    </div>
+                    <div class="col-2 text-center" style="color: rgb(235, 94, 40)">
+                        {{ d.postDate.date() }}
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+
+{% endblock %}

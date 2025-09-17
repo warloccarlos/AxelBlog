@@ -1,0 +1,39 @@
+{% extends 'template.html' %}
+
+{% block title %}
+    Create Entry -Axel
+{% endblock %}
+
+{% block login %}
+    {% if user.is_authenticated %}
+    <div class="d-flex">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+                <a class="nav-link" href="#" style="font-family: Exo2-Regular; color: rgb(235, 94, 40);">{{ user.name }}</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="{{ url_for('auth.logout') }}" style="font-family: Exo2-Regular; color: rgb(235, 94, 40);">Logout</a>
+            </li>
+        </ul>
+    </div>
+    {% endif %}
+{% endblock %}
+
+{% block content %}
+
+    <div class="container col-lg-8 p-4 mt-4 rounded-4" style="background-color: rgb(37, 36, 34);">
+        <form enctype="multipart/form-data" method="post" action="">
+            <div class="mb-3">
+                <input type="text" class="form-control" name="title" placeholder="Title of the Article">
+            </div>
+            <div class="mb-3">
+                <input type="text" class="form-control" name="author" placeholder="Author of the Article">
+            </div>
+            <div class="mb-3">
+                <textarea id="tinymce" name="body"></textarea>
+            </div>
+            <button type="submit" class="btn btn-light">Save Entry</button>
+        </form>
+    </div>
+
+{% endblock %}

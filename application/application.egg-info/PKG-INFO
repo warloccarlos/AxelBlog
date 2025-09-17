@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: application
+Version: 0.1
+Summary: Flask Full Stack Application
+Author: NazGuL
+Author-email: nazgul@dominion
+Requires-Dist: flask
+Requires-Dist: flask_sqlalchemy
+Requires-Dist: flask_migrate
+Requires-Dist: flask_wtf
+Dynamic: author
+Dynamic: author-email
+Dynamic: requires-dist
+Dynamic: summary

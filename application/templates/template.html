@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>
+            {% block title %} Template - AxelBlog{% endblock %}
+        </title>
+        <link rel="stylesheet" href="../static/bootstrap.min.css">
+        <link rel="stylesheet" href="../static/style.css">
+        <script src="../static/tinymce/js/tinymce/tinymce.min.js"></script>
+        <script>
+            tinymce.init({
+	        selector: 'textarea#tinymce',
+	        plugins: [
+                "advlist autolink lists link image charmap print preview anchor",
+                "searchreplace visualblocks code fullscreen",
+                "insertdatetime media table paste codesample"
+            ],
+            toolbar:
+                "undo redo | fontselect styleselect fontsizeselect | bold italic | alignleft aligncenter alignright alignjustify | bullist numlist outdent indent | link image | codesample action section button",
+	        font_formats:"Segoe UI=Segoe UI;",
+	        fontsize_formats: "8px 9px 10px 11px 12px 14px 16px 18px 20px 22px 24px 26px 28px 30px 32px 34px 36px 38px 40px 42px 44px 46px 48px 50px 52px 54px 56px 58px 60px 62px 64px 66px 68px 70px 72px 74px 76px 78px 80px 82px 84px 86px 88px 90px 92px 94px 94px 96px",
+	        height: 600
+	    });
+        </script>
+    </head>
+    <body>
+        <script src="{{url_for('static', filename='jquery-3.7.0.js')}}"></script>
+        <script src="{{url_for('static', filename='popper.min.js')}}"></script>
+        <script src="{{url_for('static', filename='bootstrap.js')}}"></script>
+        <script src="{{url_for('static', filename='index.js')}}"></script>
+
+        <div class="container-fluid" style="background-image: url('../static/images/P1000102.JPG'); background-repeat: repeat; background-size: auto;" >
+            <nav class="navbar navbar-expand-lg rounded-bottom-3" style="background-color: rgb(37, 36, 34);">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="{{ url_for('view.index') }}" style="font-family: AmericanCaptain; color: rgb(235, 94, 40)">A x e l</a>
+                    <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" style="font-family: Exo2-Regular; color: rgb(235, 94, 40);" href="{{ url_for('view.index') }}">
+                                    Home
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="{{ url_for('view.articles') }}" style="font-family: Exo2-Regular; color: rgb(235, 94, 40);">
+                                    Articles
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="{{ url_for('view.gallery') }}" style="font-family: Exo2-Regular; color: rgb(235, 94, 40);">
+                                    Gallery
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="{{ url_for('view.videos') }}" style="font-family: Exo2-Regular; color: rgb(235, 94, 40);">
+                                    Videos
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="{{ url_for('view.about') }}" style="font-family: Exo2-Regular; color: rgb(235, 94, 40);">
+                                    About
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="{{ url_for('view.contact') }}" style="font-family: Exo2-Regular; color: rgb(235, 94, 40);">Contact</a>
+                            </li>
+                        </ul>
+                        {% block login %}
+
+                        {% endblock %}
+                    </div>
+                </div>
+            </nav>
+            <div class="container-fluid mt-2 mb-2 p-5 d-flex rounded-4 align-items-center justify-content-center">
+                <div class="col-xl-6 mt-5 rounded-4 display-1 text-center"
+                     style="font-family: AmericanCaptain; color: rgb(235, 94, 40); background-color: rgba(37, 36, 34, 0.9)">
+                    {% block head %} <u> A x e l - The Cane Corso </u> {% endblock %}
+                </div>
+            </div>
+            <div class="mt-1 fs-4 text-center text-light" style="font-family: Exo2-Regular; color: rgb(255, 252, 242);">
+                <sub><u>{% block sub %} A Living Account of an Italian Mastiff {% endblock %}</u></sub>
+            </div>
+
+            {% block content %}
+
+            {% endblock %}
+
+            <div class="container-fluid mt-4 rounded-top-4" style="background-color: rgb(37, 36, 34);">
+                <footer class="p-3">
+                    <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+                        <li class="nav-item"><a href="{{ url_for('view.index') }}" class="nav-link px-2 text-decoration-none" style="color: rgb(235, 94, 40)">
+                            Home</a>
+                        </li>
+                        <li class="nav-item"><a href="{{ url_for('view.gallery') }}" class="nav-link px-2 text-decoration-none" style="color: rgb(235, 94, 40)">
+                            Gallery</a>
+                        </li>
+                        <li class="nav-item"><a href="{{ url_for('view.videos') }}" class="nav-link px-2 text-decoration-none" style="color: rgb(235, 94, 40)">
+                            Videos</a>
+                        </li>
+                        <li class="nav-item"><a href="{{ url_for('view.articles') }}" class="nav-link px-2 text-decoration-none" style="color: rgb(235, 94, 40)">
+                            Articles</a>
+                        </li>
+                        <li class="nav-item"><a href="{{ url_for('view.about') }}" class="nav-link px-2 text-decoration-none" style="color: rgb(235, 94, 40)">
+                            About</a>
+                        </li>
+                        <li class="nav-item"><a href="{{ url_for('view.contact') }}" class="nav-link px-2 text-decoration-none" style="color: rgb(235, 94, 40)">
+                            Contact</a>
+                        </li>
+                    </ul>
+                    <p class="text-center" style="color: rgb(235, 94, 40)">&copy; 2024 S Khajuria</p>
+                </footer>
+            </div>
+        </div>
+
+    </body>
+</html>

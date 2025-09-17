@@ -1,0 +1,26 @@
+{% extends 'template.html' %}
+
+{% block title %}
+    Gallery - Axel
+{% endblock %}
+
+{% block content %}
+
+    <div class="container rounded-3" style="background-color: rgb(37, 36, 34);">
+        <div class="row d-flex justify-content-center">
+            <div class="col-sm-8">
+                <div class="text-center fs-1 rounded-2 p-3" style="color: rgb(235, 94, 40); font-family: AmericanCaptain; ">
+                    <u>V I D E O S</u>
+                </div>
+            </div>
+        </div>
+        <div class="d-flex justify-content-center align-items-center">
+            <iframe class="mb-4" width="560" height="315" src="https://www.youtube.com/embed/xd3opO_DTnA?si=u5p7wfge4p9hJmGP"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+
+{% endblock %}
